@@ -1,0 +1,46 @@
+# =======================
+# Unity Generated Folders
+# =======================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Memory captures
+MemoryCaptures/
+
+# Asset Store tools
+Assets/AssetStoreTools*
+
+# =======================
+# VS Code
+# =======================
+.vscode/
+
+# VS Code extensions
+.history/
+*.code-workspace
+
+# =======================
+# OS Files
+# =======================
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# =======================
+# Build Artifacts
+# =======================
+*.apk
+*.aab
+*.unitypackage
+
+# =======================
+# Unity Collaborate
+# =======================
+.collab/
